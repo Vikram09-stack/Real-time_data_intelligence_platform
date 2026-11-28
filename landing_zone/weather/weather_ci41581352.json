@@ -1,0 +1,33 @@
+{
+    "earthquake_id": "ci41581352",
+    "earthquake_place": "4 km SW of Baldwin Hills, CA",
+    "latitude": 33.98267,
+    "longitude": -118.40117,
+    "weather_response": {
+        "latitude": 33.97163,
+        "longitude": -118.409515,
+        "generationtime_ms": 0.20420551300048828,
+        "utc_offset_seconds": 0,
+        "timezone": "GMT",
+        "timezone_abbreviation": "GMT",
+        "elevation": 7.0,
+        "current_units": {
+            "time": "iso8601",
+            "interval": "seconds",
+            "temperature_2m": "\u00b0C",
+            "relative_humidity_2m": "%",
+            "precipitation": "mm",
+            "weather_code": "wmo code",
+            "wind_speed_10m": "km/h"
+        },
+        "current": {
+            "time": "2026-11-28T18:45",
+            "interval": 900,
+            "temperature_2m": 21.6,
+            "relative_humidity_2m": 64,
+            "precipitation": 0.0,
+            "weather_code": 3,
+            "wind_speed_10m": 3.4
+        }
+    }
+}
